@@ -10,3 +10,10 @@ ENUNCIADO:
 """
 
 # TODO: Desenvolva o algoritmo abaixo:
+
+monitores=["Ryan Mesquita Damasceno",]
+
+monitores.append(input("digite o nome do nome monitor: "))
+monitores.append(input("digite o nome do nome monitor: "))
+monitores[0]="Ryan Mesquita Damasceno"
+print("lista de monitores: ",monitores)
